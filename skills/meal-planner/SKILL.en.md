@@ -1,3 +1,8 @@
+---
+name: meal-planner
+description: Use when the user needs Meal Planner (meal-planner). Daily 'what to eat' stress and unplanned shopping waste; you want a weekly menu by household size and taste.
+---
+
 # Meal Planner (meal-planner)
 
 ## When to use

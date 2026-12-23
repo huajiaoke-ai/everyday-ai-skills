@@ -1,3 +1,8 @@
+---
+name: story-writer
+description: 当用户需要故事创作（story-writer）时使用。想写小说或短故事，有个点子却搭不起结构，人物单薄，写到一半卡住。
+---
+
 # 故事创作（story-writer）
 
 ## 适用场景

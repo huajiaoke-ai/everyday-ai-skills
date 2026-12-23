@@ -1,3 +1,8 @@
+---
+name: weekly-report
+description: Use when the user needs Weekly Report (weekly-report). You did a lot this week but your report reads like a task list with no visible outcomes.
+---
+
 # Weekly Report (weekly-report)
 
 ## When to use

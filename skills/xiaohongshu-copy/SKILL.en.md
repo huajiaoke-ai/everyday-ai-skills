@@ -1,3 +1,8 @@
+---
+name: xiaohongshu-copy
+description: Use when the user needs Xiaohongshu Copy (xiaohongshu-copy). Your posts get no traction: flat titles, manual-like body text, nothing worth saving.
+---
+
 # Xiaohongshu Copy (xiaohongshu-copy)
 
 ## When to use

@@ -1,3 +1,8 @@
+---
+name: presentation-outline
+description: 当用户需要演示大纲（presentation-outline）时使用。要做汇报或路演 PPT，材料很多但不知道怎么排顺序、每页讲什么，怕超时又怕讲不清。
+---
+
 # 演示大纲（presentation-outline）
 
 ## 适用场景

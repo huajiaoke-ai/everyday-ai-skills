@@ -1,3 +1,8 @@
+---
+name: image-prompt
+description: 当用户需要绘图提示词（image-prompt）时使用。用 AI 绘图总出不想要的图：描述太笼统、风格不稳定、负面词不会写。
+---
+
 # 绘图提示词（image-prompt）
 
 ## 适用场景

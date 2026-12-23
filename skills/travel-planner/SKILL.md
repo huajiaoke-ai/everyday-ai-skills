@@ -1,3 +1,8 @@
+---
+name: travel-planner
+description: 当用户需要旅行规划（travel-planner）时使用。假期想出去玩，攻略看了一堆还是排不出路线，怕绕路、怕踩坑、怕超预算。
+---
+
 # 旅行规划（travel-planner）
 
 ## 适用场景

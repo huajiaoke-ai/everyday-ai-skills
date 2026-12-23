@@ -1,3 +1,8 @@
+---
+name: study-plan
+description: Use when the user needs Study Plan (study-plan). You want to learn a skill or prepare for an exam but keep stalling or burning out on overfull plans.
+---
+
 # Study Plan (study-plan)
 
 ## When to use

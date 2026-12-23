@@ -1,3 +1,8 @@
+---
+name: flashcards
+description: 当用户需要记忆卡片（flashcards）时使用。背单词、记知识点、准备面试，总觉得看过就忘，需要把材料变成能反复自测的卡片。
+---
+
 # 记忆卡片（flashcards）
 
 ## 适用场景

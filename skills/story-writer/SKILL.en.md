@@ -1,3 +1,8 @@
+---
+name: story-writer
+description: Use when the user needs Story Writer (story-writer). You have an idea but no structure, flat characters, and you stall halfway.
+---
+
 # Story Writer (story-writer)
 
 ## When to use

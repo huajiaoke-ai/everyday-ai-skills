@@ -1,3 +1,8 @@
+---
+name: explain-simply
+description: 当用户需要通俗讲解（explain-simply）时使用。遇到看不懂的概念、合同条款、技术名词，需要有人用大白话讲清，最好带例子。
+---
+
 # 通俗讲解（explain-simply）
 
 ## 适用场景

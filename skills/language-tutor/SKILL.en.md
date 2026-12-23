@@ -1,3 +1,8 @@
+---
+name: language-tutor
+description: Use when the user needs Language Tutor (language-tutor). You lack a speaking partner and want conversation plus corrections and a vocabulary list.
+---
+
 # Language Tutor (language-tutor)
 
 ## When to use

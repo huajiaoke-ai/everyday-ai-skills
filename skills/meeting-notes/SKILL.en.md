@@ -1,3 +1,8 @@
+---
+name: meeting-notes
+description: Use when the user needs Meeting Notes (meeting-notes). You have a transcript, chat log, or rough notes and need minutes you can share, with clear owners and deadlines.
+---
+
 # Meeting Notes (meeting-notes)
 
 ## When to use

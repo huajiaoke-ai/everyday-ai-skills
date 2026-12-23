@@ -1,3 +1,8 @@
+---
+name: fitness-coach
+description: 当用户需要健身计划（fitness-coach）时使用。想健身但不知道练什么、练多少，怕动作不对受伤，也怕三天打鱼两天晒网。
+---
+
 # 健身计划（fitness-coach）
 
 ## 适用场景

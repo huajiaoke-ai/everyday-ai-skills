@@ -1,3 +1,8 @@
+---
+name: short-video-script
+description: 当用户需要短视频脚本（short-video-script）时使用。想拍短视频但对着镜头没话说，拍出来没节奏、没看点，剪辑时才发现缺镜头。
+---
+
 # 短视频脚本（short-video-script）
 
 ## 适用场景

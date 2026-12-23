@@ -1,3 +1,8 @@
+---
+name: gift-ideas
+description: Use when the user needs Gift Ideas (gift-ideas). Birthdays, holidays, thank-you gifts: you fear wrong, cliché, or over-budget choices, plus the card text.
+---
+
 # Gift Ideas (gift-ideas)
 
 ## When to use

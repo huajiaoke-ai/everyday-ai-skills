@@ -1,3 +1,8 @@
+---
+name: short-video-script
+description: Use when the user needs Short Video Script (short-video-script). You freeze on camera; videos lack rhythm and you discover missing shots while editing.
+---
+
 # Short Video Script (short-video-script)
 
 ## When to use

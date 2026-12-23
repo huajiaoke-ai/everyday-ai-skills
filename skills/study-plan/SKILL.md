@@ -1,3 +1,8 @@
+---
+name: study-plan
+description: 当用户需要学习计划（study-plan）时使用。想学一门技能或备考，收藏了很多资料却迟迟不动，或计划排得太满坚持不下去。
+---
+
 # 学习计划（study-plan）
 
 ## 适用场景

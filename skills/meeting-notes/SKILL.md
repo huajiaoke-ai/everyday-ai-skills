@@ -1,3 +1,8 @@
+---
+name: meeting-notes
+description: 当用户需要会议纪要（meeting-notes）时使用。开完会有一堆录音转写、聊天记录或潦草笔记，需要整理成能直接发群里的纪要，并明确谁负责什么、什么时候交。
+---
+
 # 会议纪要（meeting-notes）
 
 ## 适用场景

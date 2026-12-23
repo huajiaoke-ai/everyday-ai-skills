@@ -1,3 +1,8 @@
+---
+name: explain-simply
+description: Use when the user needs Explain Simply (explain-simply). You hit a concept, clause, or technical term you cannot parse and want it in plain words with examples.
+---
+
 # Explain Simply (explain-simply)
 
 ## When to use

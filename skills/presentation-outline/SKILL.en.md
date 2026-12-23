@@ -1,3 +1,8 @@
+---
+name: presentation-outline
+description: Use when the user needs Presentation Outline (presentation-outline). You have material for a report or pitch but no clear page order, and you fear running over time.
+---
+
 # Presentation Outline (presentation-outline)
 
 ## When to use

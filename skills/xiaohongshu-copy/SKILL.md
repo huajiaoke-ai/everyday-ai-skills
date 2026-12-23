@@ -1,3 +1,8 @@
+---
+name: xiaohongshu-copy
+description: 当用户需要小红书文案（xiaohongshu-copy）时使用。发小红书没流量，标题平淡、正文像说明书，不知道怎么写才有人点、有人收藏。
+---
+
 # 小红书文案（xiaohongshu-copy）
 
 ## 适用场景

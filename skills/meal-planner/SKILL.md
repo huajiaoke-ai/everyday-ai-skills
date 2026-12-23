@@ -1,3 +1,8 @@
+---
+name: meal-planner
+description: 当用户需要菜谱规划（meal-planner）时使用。每天纠结吃什么，买菜没计划导致浪费，想按人数和口味排一周菜单。
+---
+
 # 菜谱规划（meal-planner）
 
 ## 适用场景

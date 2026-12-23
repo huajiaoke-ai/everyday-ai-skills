@@ -1,3 +1,8 @@
+---
+name: language-tutor
+description: 当用户需要语言陪练（language-tutor）时使用。学外语缺陪练：想练口语对话，又希望有人纠正错误、整理生词，而不是只陪聊。
+---
+
 # 语言陪练（language-tutor）
 
 ## 适用场景

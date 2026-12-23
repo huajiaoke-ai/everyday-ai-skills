@@ -1,3 +1,8 @@
+---
+name: image-prompt
+description: Use when the user needs Image Prompt (image-prompt). AI image results miss the mark: vague descriptions, unstable style, no negative prompts.
+---
+
 # Image Prompt (image-prompt)
 
 ## When to use

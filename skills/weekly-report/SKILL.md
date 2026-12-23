@@ -1,3 +1,8 @@
+---
+name: weekly-report
+description: 当用户需要周报生成（weekly-report）时使用。一周做了很多事但写周报时只会罗列流水账，领导看不出成果和重点。
+---
+
 # 周报生成（weekly-report）
 
 ## 适用场景

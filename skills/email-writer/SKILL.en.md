@@ -1,3 +1,8 @@
+---
+name: email-writer
+description: Use when the user needs Email Writer (email-writer). You need a work email — report, follow-up, refusal, thanks — that is clear without sounding harsh.
+---
+
 # Email Writer (email-writer)
 
 ## When to use

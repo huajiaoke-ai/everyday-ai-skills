@@ -1,3 +1,8 @@
+---
+name: email-writer
+description: 当用户需要邮件写作（email-writer）时使用。要写工作邮件但拿不准语气：汇报、催办、拒绝、致谢、跨部门协调，既要把事说清又不得罪人。
+---
+
 # 邮件写作（email-writer）
 
 ## 适用场景

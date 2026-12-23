@@ -1,3 +1,8 @@
+---
+name: flashcards
+description: Use when the user needs Flashcards (flashcards). You keep forgetting what you read and need self-test cards for vocabulary, concepts, or interviews.
+---
+
 # Flashcards (flashcards)
 
 ## When to use

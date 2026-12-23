@@ -1,3 +1,8 @@
+---
+name: gift-ideas
+description: 当用户需要送礼参谋（gift-ideas）时使用。生日、节日、答谢要送礼，怕送错、怕俗套、怕超预算，还要写贺卡。
+---
+
 # 送礼参谋（gift-ideas）
 
 ## 适用场景

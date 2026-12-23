@@ -1,3 +1,8 @@
+---
+name: travel-planner
+description: Use when the user needs Travel Planner (travel-planner). You have read many guides but still cannot build a route without backtracking or overspending.
+---
+
 # Travel Planner (travel-planner)
 
 ## When to use

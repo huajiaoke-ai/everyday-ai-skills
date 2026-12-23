@@ -1,3 +1,8 @@
+---
+name: fitness-coach
+description: Use when the user needs Fitness Coach (fitness-coach). You want to train but do not know what or how much, and worry about form and consistency.
+---
+
 # Fitness Coach (fitness-coach)
 
 ## When to use
